@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Synora Auth Test</title>
+</head>
+<body>
+    <h1>Synora Technologies</h1>
+    <p>Testing Supabase connection...</p>
+
+    <!-- Supabase JavaScript library -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Your Supabase configuration -->
+    <script src="supabase-config.js"></script>
+
+    <script>
+        if (typeof supabaseClient !== "undefined") {
+            console.log("Supabase client loaded successfully!");
+            document.querySelector("p").textContent =
+                "Supabase client loaded successfully!";
+        } else {
+            console.error("Supabase client not found.");
+            document.querySelector("p").textContent =
+                "Connection setup needs checking.";
+        }
+    </script>
+</body>
+</html>
